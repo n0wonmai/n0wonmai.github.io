@@ -460,11 +460,15 @@
                         </div>
                         <div class="command-item">
                             <span class="command-code">!wave &lt;multiplier&gt;</span>
-                            <span class="command-desc" data-i18n="cmd_wave">Increases the number of zeds on the next wave by the specified multiplier</span>
+                            <span class="command-desc" data-i18n="cmd_wave">Starts a vote to increase the number of zeds by the specified multiplier (1-100)</span>
                         </div>
                         <div class="command-item">
                             <span class="command-code">!killzeds</span>
-                            <span class="command-desc" data-i18n="cmd_killzeds">Kill the zeds (in case they are stuck)</span>
+                            <span class="command-desc" data-i18n="cmd_killzeds">Starts a vote to kill all zeds (in case they are stuck)</span>
+                        </div>
+                        <div class="command-item">
+                            <span class="command-code">!skip</span>
+                            <span class="command-desc" data-i18n="cmd_skip">Starts a vote to skip the current wave</span>
                         </div>
                         <div class="command-item">
                             <span class="command-code">!help</span>
@@ -472,11 +476,9 @@
                         </div>
                     </div>
 
-                    <!--
                     <div class="help-tip">
-                        <p data-i18n="helpTip">💡 <strong>Tip:</strong> Use <code>!skins</code> to see available skin IDs, then <code>!skin &lt;id&gt;</code> to apply them!</p>
+                        <p data-i18n="helpTip">💡 <strong>Voting:</strong> when a vote popup appears, press <code>F1</code> to vote YES or <code>F2</code> to vote NO!</p>
                     </div>
-                    -->
                 </div>
             </div>
 
@@ -547,10 +549,11 @@
                 cmd_skin: 'Apply a skin to your weapon',
                 cmd_clean: 'Remove the skin from your weapon',
                 cmd_buy: 'Open the donation shop page',
-                cmd_wave: 'Increases the number of zeds on the next wave by the specified multiplier',
-                cmd_killzeds: 'Kill the zeds (in case they are stuck)',
+                cmd_wave: 'Starts a vote to increase the number of zeds by the specified multiplier (1-100)',
+                cmd_killzeds: 'Starts a vote to kill all zeds (in case they are stuck)',
+                cmd_skip: 'Starts a vote to skip the current wave',
                 cmd_help: 'Opens this help page',
-                helpTip: '💡 <strong>Tip:</strong> Use <code>!skins</code> to see available skin IDs, then <code>!skin &lt;id&gt;</code> to apply them!',
+                helpTip: '💡 <strong>Voting:</strong> when a vote popup appears, press <code>F1</code> to vote YES or <code>F2</code> to vote NO!',
                 vipTitle: 'VIP Benefits',
                 vipDesc: 'Exclusive features for VIP members',
                 vip1: '<strong>Unique Weapons:</strong> M4A1 Gold Edition, Jericho 941 Gold Edition, Gold Edition Camo',
@@ -579,10 +582,11 @@
                 cmd_skin: 'Применить скин к оружию',
                 cmd_clean: 'Снять скин с оружия',
                 cmd_buy: 'Открыть страницу донатов',
-                cmd_wave: 'Увеличивает количество зедов на следующей волне на указанный множитель',
-                cmd_killzeds: 'Убить зедов (в случае если они застряли)',
+                cmd_wave: 'Запускает голосование за увеличение количества зедов на указанный множитель (1-100)',
+                cmd_killzeds: 'Запускает голосование за убийство всех зедов (в случае если они застряли)',
+                cmd_skip: 'Запускает голосование за пропуск текущей волны',
                 cmd_help: 'Открывает эту страницу',
-                helpTip: '💡 <strong>Совет:</strong> Используйте <code>!skins</code>, чтобы увидеть доступные ID скинов, затем <code>!skin &lt;id&gt;</code>, чтобы применить их!',
+                helpTip: '💡 <strong>Голосование:</strong> когда появится окно голосования, нажмите <code>F1</code> — ДА или <code>F2</code> — НЕТ!',
                 vipTitle: 'Преимущества VIP',
                 vipDesc: 'Эксклюзивные функции для VIP-участников',
                 vip1: '<strong>Уникальное оружие:</strong> M4A1 Gold Edition, Jericho 941 Gold Edition, Камуфляж Gold Edition',

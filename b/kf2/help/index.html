@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title data-i18n="title">Ultimate Apocalypse - Help Center</title>
+    <title data-i18n="title">Ultimate Apocalypse - Wiki</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="./assets/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
     <link href="./assets/images/favicon.ico" rel="shortcut icon" sizes="32x32">
@@ -401,12 +401,12 @@
         <div class="header">
             <div class="logo">
                 <div class="logo-icon"></div>
-                <h1 data-i18n="pageTitle">Ultimate Apocalypse | Help Center</h1>
+                <h1 data-i18n="pageTitle">Ultimate Apocalypse | Wiki</h1>
             </div>
             <div class="tagline" data-i18n="tagline">Your guide to server commands and VIP benefits</div>
             <div class="nav-links">
                 <a href="https://n0wonmai.github.io/b/kf2/" class="nav-link" data-i18n="navDonate">💰 Donate</a>
-                <a href="https://n0wonmai.github.io/b/kf2/help/" class="nav-link active" data-i18n="navHelp">❓ Help Center</a>
+                <a href="https://n0wonmai.github.io/b/kf2/help/" class="nav-link active" data-i18n="navHelp">❓ Wiki</a>
             </div>
         </div>
 
@@ -431,6 +431,10 @@
                             <span class="command-desc" data-i18n="cmd_lk">Shows your personal player information</span>
                         </div>
                         <div class="command-item">
+                            <span class="command-code">!daily</span>
+                            <span class="command-desc" data-i18n="cmd_daily">Claim your daily gift</span>
+                        </div>
+                        <div class="command-item">
                             <span class="command-code">!store</span>
                             <span class="command-desc" data-i18n="cmd_store">Opens the Orgelbox store</span>
                         </div>
@@ -453,6 +457,14 @@
                         <div class="command-item">
                             <span class="command-code">!clean</span>
                             <span class="command-desc" data-i18n="cmd_clean">Remove the skin from your weapon</span>
+                        </div>
+                        <div class="command-item">
+                            <span class="command-code">!sprays</span>
+                            <span class="command-desc" data-i18n="cmd_sprays">Shows all wall sprays you own</span>
+                        </div>
+                        <div class="command-item">
+                            <span class="command-code">!spray &lt;id&gt;</span>
+                            <span class="command-desc" data-i18n="cmd_spray">Apply a wall spray from your list</span>
                         </div>
                         <div class="command-item">
                             <span class="command-code">!buy</span>
@@ -485,7 +497,7 @@
             <!-- VIP Benefits Card -->
             <div class="card">
                 <div class="card-header">
-                    <div class="icon">👑</div>
+                    <div class="icon">💎</div>
                     <div>
                         <h2 data-i18n="vipTitle">VIP Benefits</h2>
                         <p data-i18n="vipDesc">Exclusive features for VIP members</p>
@@ -494,23 +506,23 @@
                 <div class="card-content">
                     <div class="vip-features">
                         <div class="vip-feature">
-                            <div class="vip-feature-icon">⭐</div>
+                            <div class="vip-feature-icon">🎟️</div>
                             <div class="vip-feature-text" data-i18n="vip1"><strong>Premium Weapons:</strong> M4A1 Gold Edition, Jericho 941 Gold Edition, Gold Edition Paintjob</div>
                         </div>
                         <div class="vip-feature">
-                            <div class="vip-feature-icon">⭐</div>
+                            <div class="vip-feature-icon">🎟️</div>
                             <div class="vip-feature-text" data-i18n="vip2"><strong>Increased Pickups:</strong> Higher amount of armor and ammo from pickups</div>
                         </div>
                         <div class="vip-feature">
-                            <div class="vip-feature-icon">⭐</div>
+                            <div class="vip-feature-icon">🎟️</div>
                             <div class="vip-feature-text" data-i18n="vip3"><strong>Full Unlock:</strong> All game cosmetics and emotes are unlocked</div>
                         </div>
                         <div class="vip-feature">
-                            <div class="vip-feature-icon">⭐</div>
+                            <div class="vip-feature-icon">🎟️</div>
                             <div class="vip-feature-text" data-i18n="vip4"><strong>Starting Dosh:</strong> More money (dosh) available at the start of the game</div>
                         </div>
                         <div class="vip-feature">
-                            <div class="vip-feature-icon">⭐</div>
+                            <div class="vip-feature-icon">🎟️</div>
                             <div class="vip-feature-text" data-i18n="vip5"><strong>Exclusive Characters:</strong> Unique VIP-only characters unlocked</div>
                         </div>
                     </div>
@@ -533,21 +545,24 @@
     <script>
         const I18N = {
             en: {
-                title: 'Ultimate Apocalypse - Help Center',
-                pageTitle: 'Ultimate Apocalypse | Help Center',
+                title: 'Ultimate Apocalypse | Killing Floor 2',
+                pageTitle: 'Ultimate Apocalypse',
                 tagline: 'Your guide to server commands and VIP benefits',
-                navDonate: '💰 Donate',
-                navHelp: '❓ Help Center',
+                navDonate: 'Donate',
+                navHelp: 'Wiki',
                 commandsTitle: 'Server Commands',
                 commandsDesc: 'Type these commands in the KF2 server chat',
                 cmd_myid: 'Shows your Player ID',
                 cmd_lk: 'Shows your personal player information',
+                cmd_daily: 'Claim your daily gift',
                 cmd_store: 'Opens the Orgelbox store',
                 cmd_skins: 'Shows all skins you own',
                 cmd_weapons: 'Shows all weapons you own',
                 cmd_equip: 'Equip a weapon from your list',
                 cmd_skin: 'Apply a skin to your weapon',
                 cmd_clean: 'Remove the skin from your weapon',
+                cmd_sprays: 'Shows all wall sprays you own',
+                cmd_spray: 'Apply a wall spray from your list',
                 cmd_buy: 'Open the donation shop page',
                 cmd_wave: 'Starts a vote to increase the number of zeds by the specified multiplier (1-100)',
                 cmd_killzeds: 'Starts a vote to kill all zeds (in case they are stuck)',
@@ -558,7 +573,7 @@
                 vipDesc: 'Exclusive features for VIP members',
                 vip1: '<strong>Unique Weapons:</strong> M4A1 Gold Edition, Jericho 941 Gold Edition, Gold Edition Camo',
                 vip2: '<strong>Increased Pickups:</strong> Higher amount of armor and ammo from pickups',
-                vip3: '<strong>Game Content Unlock:</strong> All game cosmetics and emotes are unlocked',
+                vip3: '<strong>Game Content Unlock:</strong> All game cosmetics, weapon skins and emotes are unlocked',
                 vip4: '<strong>Starting Dosh:</strong> More dosh available at the start of the game',
                 vip5: '<strong>Exclusive Characters:</strong> Unique VIP-only characters unlocked',
                 vipBadge: '✨ GET VIP TODAY ✨',
@@ -566,21 +581,24 @@
                 footerTip: 'Type <code>!help</code> in game to open this page'
             },
             ru: {
-                title: 'Ultimate Apocalypse - Центр помощи',
-                pageTitle: 'Ultimate Apocalypse | Центр помощи',
+                title: 'Ultimate Apocalypse | Killing Floor 2',
+                pageTitle: 'Ultimate Apocalypse ',
                 tagline: 'Руководство по командам сервера и преимуществам VIP',
-                navDonate: '💰 Донат',
-                navHelp: '❓ Центр помощи',
+                navDonate: 'Донат',
+                navHelp: 'Вики',
                 commandsTitle: 'Команды сервера',
                 commandsDesc: 'Введите эти команды в чате сервера',
                 cmd_myid: 'Показывает ваш ID игрока',
                 cmd_lk: 'Показывает вашу персональную информацию',
+                cmd_daily: 'Получить ежедневный подарок',
                 cmd_store: 'Открывает магазин Orgelbox',
                 cmd_skins: 'Показывает все скины, которыми вы владеете',
                 cmd_weapons: 'Показывает все оружие, которым вы владеете',
                 cmd_equip: 'Экипировать оружие из списка',
                 cmd_skin: 'Применить скин к оружию',
                 cmd_clean: 'Снять скин с оружия',
+                cmd_sprays: 'Показывает все граффити, которыми вы владеете',
+                cmd_spray: 'Применить граффити из списка',
                 cmd_buy: 'Открыть страницу донатов',
                 cmd_wave: 'Запускает голосование за увеличение количества зедов на указанный множитель (1-100)',
                 cmd_killzeds: 'Запускает голосование за убийство всех зедов (в случае если они застряли)',
@@ -589,9 +607,9 @@
                 helpTip: '💡 <strong>Голосование:</strong> когда появится окно голосования, нажмите <code>F1</code> — ДА или <code>F2</code> — НЕТ!',
                 vipTitle: 'Преимущества VIP',
                 vipDesc: 'Эксклюзивные функции для VIP-участников',
-                vip1: '<strong>Уникальное оружие:</strong> M4A1 Gold Edition, Jericho 941 Gold Edition, Камуфляж Gold Edition',
+                vip1: '<strong>Уникальное оружие:</strong> Золотая M4A1, Золотой Jericho 941, Золотой камуфляж',
                 vip2: '<strong>Увеличенные пикапы:</strong> Больше брони и патронов из пикапов',
-                vip3: '<strong>Полная разблокировка игрового контента:</strong> Все косметические предметы и эмоции разблокированы',
+                vip3: '<strong>Полная разблокировка игрового контента:</strong> Все косметические предметы, скины на оружие и эмоции разблокированы',
                 vip4: '<strong>Стартовые деньги:</strong> Больше дош в начале игры',
                 vip5: '<strong>Эксклюзивные персонажи:</strong> Уникальные VIP-персонажи разблокированы',
                 vipBadge: '✨ ПОЛУЧИ VIP СЕГОДНЯ ✨',

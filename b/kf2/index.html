@@ -28,12 +28,12 @@
             </div>
             <div class="tagline" data-i18n="tagline">Your donations help us maintain and develop the server. Thank you.</div>
             <div class="nav-links">
-                <a href="https://n0wonmai.github.io/b/kf2/" class="nav-link active" data-i18n="navDonate">💰 Donate</a>
-                <a href="https://n0wonmai.github.io/b/kf2/help/" class="nav-link" data-i18n="navHelp">❓ Help Center</a>
+                <a href="https://n0wonmai.github.io/b/kf2/" class="nav-link active" data-i18n="navDonate">💸 Donate</a>
+                <a href="https://n0wonmai.github.io/b/kf2/help/" class="nav-link" data-i18n="navHelp">❓ Wiki</a>
             </div>
         </div>
         <div class="instruction-card">
-            <h3 data-i18n="instructionTitle">⚠️ EXTREMELY IMPORTANT INFO, DO NOT SKIP</h3>
+            <!-- <h3 data-i18n="instructionTitle">⚠️ EXTREMELY IMPORTANT INFO, DO NOT SKIP</h3> -->
             <div class="steps">
                 <div class="step">
                     <div class="step-number">1</div>
@@ -100,30 +100,30 @@
                 <div class="card-content">
                     <div class="pricing-grid" id="pricingGrid">
                         <div class="price-card" data-item="100 Cash" data-price="200" data-cash="100">
-                            <div class="price-icon">💰</div>
+                            <div class="price-icon">💸</div>
                             <div class="price-name">100 Cash</div>
                             <div class="price-value">200 RUB</div>
                         </div>
                         <div class="price-card" data-item="500 + 200 Cash" data-price="800" data-cash="700">
-                            <div class="price-icon">💰</div>
+                            <div class="price-icon">💸</div>
                             <div class="price-name" data-i18n="price2Name">500 + 200 Cash</div>
                             <div class="price-value">800 RUB</div>
                             <div class="price-bonus" data-i18n="price2Bonus">+200 bonus</div>
                         </div>
                         <div class="price-card" data-item="1000 + 500 Cash" data-price="1500" data-cash="1500">
-                            <div class="price-icon">💰</div>
+                            <div class="price-icon">💸</div>
                             <div class="price-name" data-i18n="price3Name">1000 + 500 Cash</div>
                             <div class="price-value">1500 RUB</div>
                             <div class="price-bonus" data-i18n="price3Bonus">+500 bonus</div>
                         </div>
                         <div class="price-card" data-item="VIP 30 days" data-price="200" data-vip="30">
-                            <div class="price-icon">👑</div>
+                            <div class="price-icon">💎</div>
                             <div class="price-name" data-i18n="priceVip30Name">VIP 30 days</div>
                             <div class="price-value">200 RUB</div>
-                            <div class="price-bonus" data-i18n="priceVip30Bonus">Exclusive</div>
+                            <div class="price-bonus" data-i18n="priceVip30Bonus"></div>
                         </div>
                         <div class="price-card" data-item="VIP 90 days" data-price="400" data-vip="90">
-                            <div class="price-icon">👑</div>
+                            <div class="price-icon">💎</div>
                             <div class="price-name" data-i18n="priceVip90Name">VIP 90 days</div>
                             <div class="price-value">400 RUB</div>
                             <div class="price-bonus" data-i18n="priceVip90Bonus">Best price</div>
@@ -141,12 +141,12 @@
     <script>
         const I18N = {
             en: {
-                title: 'Ultimate Apocalypse - Donate',
-                pageTitle: 'Ultimate Apocalypse | Donations Page',
+                title: 'Ultimate Apocalypse | Killing Floor 2',
+                pageTitle: 'Ultimate Apocalypse',
                 tagline: 'Your donations help us maintain and develop the server. Thank you.',
-                navDonate: '💰 Donate',
-                navHelp: '❓ Help Center',
-                instructionTitle: '⚠️ EXTREMELY IMPORTANT INFO, DO NOT SKIP',
+                navDonate: 'Donate',
+                navHelp: 'Wiki',
+                instructionTitle: 'EXTREMELY IMPORTANT INFO, DO NOT SKIP',
                 step1: 'Type <code>!myid</code> in the KF2 server chat',
                 step2: 'Copy your <strong>Player ID</strong>',
                 step3: 'Select a product, <b>fill required fields</b> and pay via DonatePay, attaching a message',
@@ -154,7 +154,7 @@
                 paymentTitle: 'Payment',
                 paymentDesc: 'Select a product you want to buy and pay using any convenient method',
                 labelPlayerId: 'Your Player ID <font color=red>*</font>',
-                labelDiscord: 'Discord (for communication)',
+                labelDiscord: 'Discord (optional)',
                 msgCopyLabel: '⚠️ Copy this message and paste it into the payment comments:',
                 btnCopy: 'Copy',
                 copied: 'Copied!',
@@ -165,19 +165,19 @@
                 price2Bonus: '+200 bonus',
                 price3Bonus: '+500 bonus',
                 priceVip30Name: 'VIP 30 days',
-                priceVip30Bonus: 'Exclusive',
+                priceVip30Bonus: '',
                 priceVip90Name: 'VIP 90 days',
                 priceVip90Bonus: 'Best price',
                 noMsg: '❌ No message to copy',
                 msgCopied: 'Message copied! Paste it into the payment comments'
             },
             ru: {
-                title: 'Ultimate Apocalypse - Донат',
-                pageTitle: 'Ultimate Apocalypse | Страница Донатов',
+                title: 'Ultimate Apocalypse | Killing Floor 2',
+                pageTitle: 'Ultimate Apocalypse',
                 tagline: 'Ваши донаты помогают нам поддерживать и развивать сервер. Спасибо.',
-                navDonate: '💰 Донат',
-                navHelp: '❓ Центр помощи',
-                instructionTitle: '⚠️ ЧРЕЗВЫЧАЙНО ВАЖНАЯ ИНФОРМАЦИЯ, НЕ ПРОПУСКАЙТЕ',
+                navDonate: 'Донат',
+                navHelp: 'Вики',
+                instructionTitle: 'ЧРЕЗВЫЧАЙНО ВАЖНАЯ ИНФОРМАЦИЯ, НЕ ПРОПУСКАЙТЕ',
                 step1: 'Введите <code>!myid</code> в чате сервера KF2',
                 step2: 'Скопируйте ваш <strong>ID игрока</strong>',
                 step3: 'Выберите товар, <b>заполните обязательные поля</b> и оплатите через DonatePay, приложив сообщение',
@@ -185,7 +185,7 @@
                 paymentTitle: 'Оплата',
                 paymentDesc: 'Выберите товар и оплатите удобным способом',
                 labelPlayerId: 'Ваш ID игрока <font color=red>*</font>',
-                labelDiscord: 'Discord (для связи)',
+                labelDiscord: 'Discord (не обязательно)',
                 msgCopyLabel: '⚠️ Скопируйте это сообщение и вставьте его в комментарии к платежу:',
                 btnCopy: 'Скопировать',
                 copied: 'Скопировано!',
@@ -196,7 +196,7 @@
                 price2Bonus: '+200 бонус',
                 price3Bonus: '+500 бонус',
                 priceVip30Name: 'VIP 30 дней',
-                priceVip30Bonus: 'Эксклюзив',
+                priceVip30Bonus: '',
                 priceVip90Name: 'VIP 90 дней',
                 priceVip90Bonus: 'Лучшая цена',
                 noMsg: '❌ Нет сообщения для копирования',
